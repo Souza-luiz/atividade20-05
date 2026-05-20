@@ -1,0 +1,53 @@
+.galeria {
+  text-align: center;
+  padding: 20px;
+}
+
+.principal img {
+  width: 500px;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.botoes {
+  margin: 10px 0;
+}
+
+.botoes button {
+  margin: 0 5px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+.miniaturas {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.miniaturas img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+  cursor: pointer;
+  opacity: 0.6;
+  transition: 0.3s;
+}
+
+.miniaturas img:hover {
+  opacity: 1;
+}
+
+.ativa {
+  border: 3px solid #007bff;
+  opacity: 1 !important;
+}

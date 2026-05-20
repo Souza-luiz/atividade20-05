@@ -1,0 +1,38 @@
+.quiz {
+  width: 400px;
+  margin: 40px auto;
+  padding: 25px;
+  text-align: center;
+  background: #f5f5f5;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.opcoes {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.opcoes button {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #007bff;
+  color: white;
+  transition: 0.3s;
+}
+
+.opcoes button:hover {
+  background: #0056b3;
+}
+
+.correto {
+  background-color: green !important;
+}
+
+.errado {
+  background-color: red !important;
+}

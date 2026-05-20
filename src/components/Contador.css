@@ -1,0 +1,36 @@
+.contador-container {
+  text-align: center;
+  padding: 30px;
+  background-color: #f5f5f5;
+  width: 300px;
+  margin: 40px auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.contador-container h2 {
+  font-size: 48px;
+  margin: 20px 0;
+}
+
+.botoes {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.botoes button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.botoes button:hover {
+  background-color: #0056b3;
+}
